@@ -9,5 +9,5 @@
 `source /opt/ros/<distro>/setup.bash`<br>
 `colcon build`<br>
 `source install/setup.bash`<br>
-`ros2 run hello listener`
+`ros2 run hello listener`<br>
 ※nucleoと接続する必要があり、接続しなければ実行されないようになっている。
